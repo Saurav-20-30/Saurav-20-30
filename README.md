@@ -22,7 +22,7 @@
   <img src="https://www.svgrepo.com/show/353478/bash-icon.svg" height = "44"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/250px-Git_icon.svg.png" height="44"/>
   <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/github-white-icon.png" height="44"/>
-  <img src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.techlearning.com%2Flearning%2Fclassroom-tools%2Fwhat-is-tryhackme-and-how-can-i-use-it-to-teach&ved=0CBcQjRxqFwoTCNiyxs_M5pgDFQAAAAAdAAAAABA4&opi=89978449" height="44"/>
+  <img src="https://s3-eu-west-1.amazonaws.com/tpd/logos/5f00b0f031ec4d0001f1344e/0x0.png" height="44"/>
 </p>
 
 ---
